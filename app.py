@@ -16,7 +16,7 @@ UPLOAD_FOLDER = 'static/uploads'
 os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 
 # Configura tu clave API de Gemini
-genai.configure(api_key="AIzaSyCU2SPPzzTj2nQmrHqg5nFV4ur0QZIMtvk")
+genai.configure(api_key="API_KEY")
 
 # Cargar modelo YOLO
 yolo_model = YOLO("best.pt")  # modelo rápido y liviano
