@@ -1,0 +1,7 @@
+# Ignore only virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Keep everything else tracked by default
